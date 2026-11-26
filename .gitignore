@@ -1,0 +1,16 @@
+# Archivos de compilación
+cmake-build-*/
+build/
+main
+Tarea3_Analisis
+*.exe
+*.o
+
+# Configuración local y archivos temporales
+.idea/
+.agents/
+.codex/
+.aws/
+.DS_Store
+Thumbs.db
+.~lock.*#
